@@ -68,6 +68,8 @@ CH585 از ارتباط بی‌سیم **Bluetooth Low Energy 5.4** و ارتبا
 
 پوشه [Application](./Application/) شامل پروژه‌های کاربردی مبتنی بر CH585 است.
 
+<p align="center"><img src="Images/GitHub-Assets/MES-Project-Card.svg" width="100%" alt="پروژه‌ها و منابع کاربردی میکروکنترلر CH585"></p>
+
 #### صفحه‌کلید لمسی خازنی | Capacitive Touch Keyboard
 
 <p align="center">
@@ -160,6 +162,8 @@ CH585 از ارتباط بی‌سیم **Bluetooth Low Energy 5.4** و ارتبا
 5. برای آشنایی با کاربرد عملی TouchKey، ارتباط BLE و NFC، پروژه [Capacitive Touch Keyboard](./Application/CapacitiveTouchKeyboard/README.md) را مطالعه کنید.
 
 > **نکته:** پیش از استفاده از هر مثال، تنظیمات کلاک، پایه‌ها، پکیج تراشه و وابستگی‌های نرم‌افزاری آن را با سخت‌افزار واقعی خود تطبیق دهید. همه پایه‌ها و قابلیت‌ها لزوماً در تمام پکیج‌های خانواده در دسترس نیستند.
+
+<p align="center"><img src="Images/GitHub-Assets/MES-Status-Strip.svg" width="100%" alt="وضعیت منابع سخت‌افزاری و نرم‌افزاری CH585"></p>
 
 ---
 
